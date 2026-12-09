@@ -1,0 +1,19 @@
+[project]
+name = "swiss-rail-punctuality"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Furkan", email = "furkansdursun@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=2.0.1",
+]
+
+[project.scripts]
+swiss-rail-punctuality = "swiss_rail_punctuality:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
